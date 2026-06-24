@@ -1,0 +1,6 @@
+edu\rutmiit\reservation\notificationservice\listener\EventNotificationListener.class
+edu\rutmiit\reservation\notificationservice\config\RabbitMQConfig.class
+edu\rutmiit\reservation\notificationservice\NotificationServiceApplication.class
+edu\rutmiit\reservation\notificationservice\websocket\NotificationWebSocketHandler.class
+edu\rutmiit\reservation\notificationservice\listener\EventNotificationListener$NotificationPayload.class
+edu\rutmiit\reservation\notificationservice\config\WebSocketConfig.class

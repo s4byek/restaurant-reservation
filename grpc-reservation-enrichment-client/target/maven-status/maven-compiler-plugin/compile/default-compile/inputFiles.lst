@@ -1,0 +1,5 @@
+C:\ucheba\SOPkonc\restaurant-reservation\grpc-reservation-enrichment-client\src\main\java\edu\rutmiit\reservation\grpcenrichment\config\GrpcClientConfig.java
+C:\ucheba\SOPkonc\restaurant-reservation\grpc-reservation-enrichment-client\src\main\java\edu\rutmiit\reservation\grpcenrichment\config\RabbitMQConfig.java
+C:\ucheba\SOPkonc\restaurant-reservation\grpc-reservation-enrichment-client\src\main\java\edu\rutmiit\reservation\grpcenrichment\GrpcReservationEnrichmentClientApplication.java
+C:\ucheba\SOPkonc\restaurant-reservation\grpc-reservation-enrichment-client\src\main\java\edu\rutmiit\reservation\grpcenrichment\listener\ReservationCreatedListener.java
+C:\ucheba\SOPkonc\restaurant-reservation\grpc-reservation-enrichment-client\src\main\java\edu\rutmiit\reservation\grpcenrichment\publisher\EnrichmentEventPublisher.java

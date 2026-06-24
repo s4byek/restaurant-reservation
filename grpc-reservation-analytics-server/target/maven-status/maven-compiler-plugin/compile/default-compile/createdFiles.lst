@@ -1,0 +1,3 @@
+edu\rutmiit\reservation\grpcanalytics\GrpcReservationAnalyticsServerApplication.class
+edu\rutmiit\reservation\grpcanalytics\service\ReservationAnalyticsServiceImpl.class
+edu\rutmiit\reservation\grpcanalytics\config\GrpcServerLifecycle.class

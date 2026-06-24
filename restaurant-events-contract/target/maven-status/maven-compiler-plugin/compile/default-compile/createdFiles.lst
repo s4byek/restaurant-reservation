@@ -1,0 +1,10 @@
+edu\rutmiit\reservation\events\ReservationEvent.class
+edu\rutmiit\reservation\events\ReservationEvent$Created.class
+edu\rutmiit\reservation\events\ReservationEvent$Enriched.class
+edu\rutmiit\reservation\events\DepositEvent.class
+edu\rutmiit\reservation\events\RoutingKeys.class
+edu\rutmiit\reservation\events\EventMetadata.class
+edu\rutmiit\reservation\events\DepositEvent$Calculated.class
+edu\rutmiit\reservation\events\EventEnvelope.class
+edu\rutmiit\reservation\events\ReservationEvent$Cancelled.class
+edu\rutmiit\reservation\events\ReservationEvent$Paid.class

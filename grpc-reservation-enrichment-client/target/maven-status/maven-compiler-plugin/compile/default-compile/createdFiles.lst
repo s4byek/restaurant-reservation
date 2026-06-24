@@ -1,0 +1,5 @@
+edu\rutmiit\reservation\grpcenrichment\listener\ReservationCreatedListener.class
+edu\rutmiit\reservation\grpcenrichment\config\RabbitMQConfig.class
+edu\rutmiit\reservation\grpcenrichment\config\GrpcClientConfig.class
+edu\rutmiit\reservation\grpcenrichment\publisher\EnrichmentEventPublisher.class
+edu\rutmiit\reservation\grpcenrichment\GrpcReservationEnrichmentClientApplication.class
